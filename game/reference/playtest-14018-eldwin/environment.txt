@@ -1,0 +1,12 @@
+# Feverdream CHUNKINS playtest #14018 - Eldwin evidence
+recorded_at=2026-06-13T21:43:25Z
+commit=537dbeab3d7b979a7ee1391f8759a3b96dbe9afa
+kernel=Linux income-playtest-14018 6.8.0-117-generic #117-Ubuntu SMP PREEMPT_DYNAMIC Tue May  5 19:26:24 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+os_release="Ubuntu 24.04.4 LTS"
+cores=24
+               total        used        free      shared  buff/cache   available
+Mem:            31Gi        21Gi       6.1Gi       1.0Gi       4.7Gi       9.3Gi
+Swap:             0B          0B          0B
+
+Build notes: default game make failed on Ubuntu 24.04/GCC 13 because -Werror=format treats snprintf BOX%zu* name warnings as errors; playtest binary was built with -Wno-error=format-truncation only.
+cpu=AMD Ryzen 9 5900X 12-Core Processor

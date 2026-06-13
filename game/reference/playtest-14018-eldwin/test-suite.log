@@ -1,0 +1,73 @@
+=== engine regression (arena selftest)
+fd-game: world + config from arena.lua (5 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game selftest: 180 frames, daemon avg 8.43 ms => 118.6 fps, end-to-end 117.0 fps
+  player stopped at z=4.950 (wall clamp 4.951): COLLISION HELD
+  dynamic patrol box: peak deviation 4.00 — MOVED (script driving world)
+  audio triggers: 7 steps, 4 bumps, 1 jump, 1 land (device open) — HOOKS FIRED
+  last frame -> fd_game_selftest.ppm
+    PASS
+=== RELIC SWEEP logic (gametest)
+fd-game: world + config from relic_sweep.lua (14 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 180 frames, 109.6 fps end-to-end
+  score 1 (half-way 1), lives 3, state playing, highest stand 0.00, levels advanced 0, title 'Chunkins' Relic Sweep'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== CRATE CLIMB platforming (gametest)
+fd-game: world + config from crate_climb.lua (15 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 240 frames, 104.6 fps end-to-end
+  score 1 (half-way 1), lives 3, state playing, highest stand 1.00, levels advanced 0, title 'Chunkins' Crate Climb'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== GOLDEN ACORN level 1 (gametest)
+fd-game: world + config from chunkins1.lua (11 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 240 frames, 109.6 fps end-to-end
+  score 1 (half-way 1), lives 3, state playing, highest stand 1.00, levels advanced 0, title 'Golden Acorn 1: Acorn Meadow'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== GOLDEN ACORN world 4 (gametest)
+fd-game: world + config from chunkins4.lua (24 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 240 frames, 106.6 fps end-to-end
+  score 1 (half-way 1), lives 3, state playing, highest stand 0.00, levels advanced 0, title 'Golden Acorn 4: Thief's Hollow'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== WINDMILL PASS world 5 (gametest)
+fd-game: world + config from chunkins5.lua (19 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 240 frames, 103.9 fps end-to-end
+  score 1 (half-way 1), lives 3, state playing, highest stand 0.00, levels advanced 0, title 'Golden Acorn 5: Windmill Pass'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== HAZELNUT BRIDGES world 6 (gametest)
+fd-game: world + config from chunkins_hazelnut_bridges.lua (24 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 240 frames, 104.3 fps end-to-end
+  score 2 (half-way 2), lives 3, state playing, highest stand 0.55, levels advanced 0, title 'Golden Acorn 6: Hazelnut Bridges'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== CASCADE HOLLOW world 7 (gametest)
+fd-game: world + config from chunkins7.lua (27 boxes)
+fd-game: audio open — 5/5 sfx from assets, rest synthesized
+fd-game gametest: 240 frames, 52.3 fps end-to-end
+  score 2 (half-way 1), lives 3, state playing, highest stand 0.00, levels advanced 0, title 'Golden Acorn 7: Cascade Hollow'
+  pixels: REAL FRAME (non-uniform 320x180)
+  GAME LOGIC LIVE (relic collected via Lua)
+    PASS
+=== level sandbox (banned: os/io/load/require/debug)
+    PASS
+=== level-chain transition (test_win1 -> test_win2)
+  score 1 (half-way 1), lives 3, state won, highest stand 0.00, levels advanced 1, title 'LEVEL2OK'
+    PASS
+=== GPU post math: SKIPPED (no libfdpost.so — run 'make gpu')
+
+ALL TESTS PASS

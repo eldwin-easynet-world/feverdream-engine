@@ -1,0 +1,4 @@
+povray: cannot open the system configuration file /work/vendor-povray/install/etc/povray/3.7/povray.conf: No such file or directory
+povray: cannot open the user configuration file /root/.povray/3.7/povray.conf: No such file or directory
+povray: I/O restrictions are disabled
+fd-daemon: engine resident, listening on /tmp/feverdream-playtest-14018.sock (scene buffer /dev/shm/fd-scene-LLZK4d.pov)
